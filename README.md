@@ -13,8 +13,8 @@ DevOps와 클라우드에 관심이 많은 개발자입니다.
 
 ### 경험
 
-- 언어: Java, Go, Python, C#, Dart
-- 서버 프레임워크: Spring Boot, FastAPI, Laravel
+- 언어: Java, Go, Python, C#, Dart, PHP
+- 서버 프레임워크: Spring Boot, FastAPI, Laravel, Fiber
 - DB: PostgreSQL, MySQL, TimescaleDB
 - 인프라: Docker, Kubernetes, Helm, Linux
 - 관측성: Prometheus, Grafana, Loki
